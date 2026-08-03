@@ -1,0 +1,429 @@
+=================================
+  Thermal Runaway Safety System  
+=================================
+Time(s) | Temp(C) | dT/dt | State
+---------------------------------
+1s | 29.00 C | 0.00 C/s | NORMAL
+2s | 29.00 C | 0.00 C/s | NORMAL
+3s | 29.00 C | 0.00 C/s | NORMAL
+4s | 29.00 C | 0.00 C/s | NORMAL
+5s | 29.00 C | 0.00 C/s | NORMAL
+6s | 29.00 C | 0.00 C/s | NORMAL
+7s | 29.00 C | 0.00 C/s | NORMAL
+8s | 29.00 C | 0.00 C/s | NORMAL
+9s | 29.00 C | 0.00 C/s | NORMAL
+10s | 29.00 C | 0.00 C/s | NORMAL
+11s | 29.00 C | 0.00 C/s | NORMAL
+12s | 29.00 C | 0.00 C/s | NORMAL
+13s | 29.00 C | 0.00 C/s | NORMAL
+14s | 29.00 C | 0.00 C/s | NORMAL
+15s | 29.00 C | 0.00 C/s | NORMAL
+16s | 29.00 C | 0.00 C/s | NORMAL
+17s | 29.06 C | 0.01 C/s | NORMAL
+18s | 29.00 C | 0.00 C/s | NORMAL
+19s | 29.00 C | 0.00 C/s | NORMAL
+20s | 29.00 C | 0.00 C/s | NORMAL
+21s | 29.00 C | 0.00 C/s | NORMAL
+22s | 29.00 C | 0.00 C/s | NORMAL
+23s | 29.00 C | 0.00 C/s | NORMAL
+24s | 29.00 C | 0.00 C/s | NORMAL
+25s | 29.00 C | 0.00 C/s | NORMAL
+26s | 28.94 C | -0.01 C/s | NORMAL
+27s | 29.00 C | 0.00 C/s | NORMAL
+28s | 29.00 C | 0.00 C/s | NORMAL
+29s | 29.00 C | 0.00 C/s | NORMAL
+30s | 29.00 C | 0.00 C/s | NORMAL
+31s | 29.00 C | 0.00 C/s | NORMAL
+32s | 29.00 C | 0.00 C/s | NORMAL
+33s | 29.00 C | 0.00 C/s | NORMAL
+34s | 29.00 C | 0.00 C/s | NORMAL
+35s | 28.94 C | 0.00 C/s | NORMAL
+36s | 29.00 C | 0.00 C/s | NORMAL
+37s | 29.00 C | 0.00 C/s | NORMAL
+38s | 29.06 C | 0.01 C/s | NORMAL
+39s | 29.19 C | 0.02 C/s | NORMAL
+40s | 29.37 C | 0.04 C/s | NORMAL
+41s | 29.50 C | 0.06 C/s | NORMAL
+42s | 29.69 C | 0.08 C/s | NORMAL
+43s | 29.87 C | 0.10 C/s | NORMAL
+44s | 30.06 C | 0.12 C/s | NORMAL
+45s | 30.31 C | 0.15 C/s | NORMAL
+46s | 30.44 C | 0.16 C/s | NORMAL
+47s | 30.69 C | 0.18 C/s | NORMAL
+48s | 30.94 C | 0.19 C/s | NORMAL
+49s | 31.12 C | 0.19 C/s | NORMAL
+50s | 31.25 C | 0.19 C/s | NORMAL
+51s | 31.50 C | 0.20 C/s | NORMAL
+52s | 31.69 C | 0.20 C/s | NORMAL
+53s | 31.94 C | 0.21 C/s | NORMAL
+54s | 32.13 C | 0.20 C/s | NORMAL
+55s | 32.31 C | 0.21 C/s | NORMAL
+56s | 32.44 C | 0.19 C/s | NORMAL
+57s | 32.63 C | 0.19 C/s | NORMAL
+58s | 32.81 C | 0.19 C/s | NORMAL
+59s | 32.88 C | 0.18 C/s | NORMAL
+>>> WARNING: Pump ON
+60s | 33.06 C | 0.17 C/s | WARNING
+61s | 33.06 C | 0.15 C/s | WARNING
+62s | 33.25 C | 0.15 C/s | WARNING
+63s | 33.31 C | 0.13 C/s | WARNING
+64s | 33.44 C | 0.12 C/s | WARNING
+65s | 33.63 C | 0.13 C/s | WARNING
+66s | 33.75 C | 0.12 C/s | WARNING
+67s | 33.88 C | 0.12 C/s | WARNING
+68s | 34.06 C | 0.13 C/s | WARNING
+69s | 34.06 C | 0.11 C/s | WARNING
+70s | 34.31 C | 0.14 C/s | WARNING
+71s | 34.44 C | 0.13 C/s | WARNING
+72s | 34.50 C | 0.13 C/s | WARNING
+73s | 34.63 C | 0.13 C/s | WARNING
+74s | 34.75 C | 0.12 C/s | WARNING
+75s | 34.75 C | 0.11 C/s | WARNING
+76s | 34.88 C | 0.11 C/s | WARNING
+77s | 34.94 C | 0.10 C/s | WARNING
+78s | 35.06 C | 0.11 C/s | WARNING
+79s | 35.25 C | 0.10 C/s | WARNING
+80s | 35.25 C | 0.09 C/s | WARNING
+81s | 35.31 C | 0.09 C/s | WARNING
+82s | 35.38 C | 0.08 C/s | WARNING
+83s | 35.38 C | 0.07 C/s | WARNING
+84s | 35.44 C | 0.08 C/s | WARNING
+85s | 35.56 C | 0.08 C/s | WARNING
+86s | 35.63 C | 0.08 C/s | WARNING
+87s | 35.63 C | 0.06 C/s | WARNING
+88s | 35.69 C | 0.05 C/s | WARNING
+89s | 35.81 C | 0.06 C/s | WARNING
+90s | 35.88 C | 0.06 C/s | WARNING
+91s | 35.88 C | 0.06 C/s | WARNING
+92s | 36.00 C | 0.07 C/s | WARNING
+93s | 36.00 C | 0.06 C/s | WARNING
+94s | 36.06 C | 0.06 C/s | WARNING
+95s | 36.13 C | 0.06 C/s | WARNING
+96s | 36.13 C | 0.06 C/s | WARNING
+97s | 36.25 C | 0.06 C/s | WARNING
+98s | 36.25 C | 0.05 C/s | WARNING
+99s | 36.31 C | 0.05 C/s | WARNING
+100s | 36.31 C | 0.05 C/s | WARNING
+101s | 36.38 C | 0.04 C/s | WARNING
+102s | 36.38 C | 0.04 C/s | WARNING
+103s | 36.38 C | 0.03 C/s | WARNING
+104s | 36.44 C | 0.03 C/s | WARNING
+105s | 36.50 C | 0.04 C/s | WARNING
+106s | 36.50 C | 0.03 C/s | WARNING
+107s | 36.56 C | 0.03 C/s | WARNING
+108s | 36.63 C | 0.03 C/s | WARNING
+109s | 36.63 C | 0.03 C/s | WARNING
+110s | 36.69 C | 0.03 C/s | WARNING
+111s | 36.69 C | 0.03 C/s | WARNING
+112s | 36.75 C | 0.04 C/s | WARNING
+113s | 36.75 C | 0.03 C/s | WARNING
+114s | 36.75 C | 0.03 C/s | WARNING
+115s | 36.75 C | 0.03 C/s | WARNING
+116s | 36.88 C | 0.03 C/s | WARNING
+117s | 36.88 C | 0.03 C/s | WARNING
+118s | 36.88 C | 0.03 C/s | WARNING
+119s | 36.88 C | 0.02 C/s | WARNING
+120s | 36.88 C | 0.02 C/s | WARNING
+121s | 36.94 C | 0.02 C/s | WARNING
+122s | 36.94 C | 0.02 C/s | WARNING
+123s | 36.94 C | 0.02 C/s | WARNING
+124s | 36.94 C | 0.02 C/s | WARNING
+125s | 36.94 C | 0.01 C/s | WARNING
+126s | 36.94 C | 0.01 C/s | WARNING
+127s | 36.94 C | 0.01 C/s | WARNING
+>>> ALARM ACTIVATED <<<
+128s | 37.00 C | 0.01 C/s | ALARM
+129s | 37.00 C | 0.01 C/s | ALARM
+130s | 37.00 C | 0.01 C/s | ALARM
+131s | 37.00 C | 0.01 C/s | ALARM
+132s | 37.06 C | 0.01 C/s | ALARM
+133s | 37.06 C | 0.01 C/s | ALARM
+134s | 37.06 C | 0.01 C/s | ALARM
+135s | 37.06 C | 0.01 C/s | ALARM
+136s | 37.06 C | 0.01 C/s | ALARM
+>>> CRITICAL RUNAWAY DETECTED: Hard System Lockdown Triggered!
+137s | 37.06 C | 0.01 C/s | SHUTDOWN
+138s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+139s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+140s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+141s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+142s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+143s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+144s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+145s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+146s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+147s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+148s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+149s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+150s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+151s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+152s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+153s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+154s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+155s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+156s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+157s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+158s | SYSTEM LOCKED: Permanent Emergency Shutdown Mode.
+=================================
+  Thermal Runaway Safety System  
+=================================
+Time(s) | Temp(C) | dT/dt | State
+---------------------------------
+>>> WARNING: Pump ON
+1s | 36.88 C | 0.00 C/s | WARNING
+2s | 36.94 C | 0.00 C/s | WARNING
+3s | 36.94 C | 0.00 C/s | WARNING
+4s | 36.94 C | 0.00 C/s | WARNING
+5s | 36.94 C | 0.00 C/s | WARNING
+6s | 36.88 C | 0.00 C/s | WARNING
+7s | 36.88 C | 0.00 C/s | WARNING
+8s | 36.88 C | 0.00 C/s | WARNING
+9s | 36.81 C | 0.00 C/s | WARNING
+10s | 36.81 C | -0.01 C/s | WARNING
+11s | 36.75 C | -0.02 C/s | WARNING
+12s | 36.75 C | -0.02 C/s | WARNING
+13s | 36.75 C | -0.02 C/s | WARNING
+14s | 36.75 C | -0.02 C/s | WARNING
+15s | 36.69 C | -0.02 C/s | WARNING
+16s | 36.69 C | -0.02 C/s | WARNING
+17s | 36.69 C | -0.02 C/s | WARNING
+18s | 36.69 C | -0.01 C/s | WARNING
+19s | 36.63 C | -0.02 C/s | WARNING
+20s | 36.63 C | -0.01 C/s | WARNING
+21s | 36.63 C | -0.01 C/s | WARNING
+22s | 36.56 C | -0.02 C/s | WARNING
+23s | 36.63 C | -0.01 C/s | WARNING
+24s | 36.56 C | -0.01 C/s | WARNING
+25s | 36.50 C | -0.02 C/s | WARNING
+26s | 36.50 C | -0.02 C/s | WARNING
+27s | 36.50 C | -0.02 C/s | WARNING
+28s | 36.44 C | -0.02 C/s | WARNING
+29s | 36.44 C | -0.02 C/s | WARNING
+30s | 36.44 C | -0.02 C/s | WARNING
+31s | 36.38 C | -0.02 C/s | WARNING
+32s | 36.38 C | -0.03 C/s | WARNING
+33s | 36.31 C | -0.03 C/s | WARNING
+34s | 36.31 C | -0.02 C/s | WARNING
+35s | 36.25 C | -0.03 C/s | WARNING
+36s | 36.25 C | -0.03 C/s | WARNING
+37s | 36.19 C | -0.03 C/s | WARNING
+38s | 36.19 C | -0.03 C/s | WARNING
+39s | 36.19 C | -0.03 C/s | WARNING
+40s | 36.13 C | -0.03 C/s | WARNING
+41s | 36.19 C | -0.02 C/s | WARNING
+42s | 36.13 C | -0.02 C/s | WARNING
+43s | 36.13 C | -0.02 C/s | WARNING
+44s | 36.06 C | -0.02 C/s | WARNING
+45s | 36.06 C | -0.02 C/s | WARNING
+46s | 36.00 C | -0.02 C/s | WARNING
+47s | 36.00 C | -0.02 C/s | WARNING
+48s | 36.00 C | -0.02 C/s | WARNING
+49s | 35.94 C | -0.02 C/s | WARNING
+50s | 35.88 C | -0.03 C/s | WARNING
+51s | 35.94 C | -0.02 C/s | WARNING
+52s | 35.88 C | -0.03 C/s | WARNING
+53s | 35.81 C | -0.03 C/s | WARNING
+54s | 35.81 C | -0.03 C/s | WARNING
+55s | 35.81 C | -0.02 C/s | WARNING
+56s | 35.75 C | -0.03 C/s | WARNING
+57s | 35.75 C | -0.03 C/s | WARNING
+58s | 35.69 C | -0.03 C/s | WARNING
+59s | 35.69 C | -0.02 C/s | WARNING
+60s | 35.63 C | -0.03 C/s | WARNING
+61s | 35.69 C | -0.02 C/s | WARNING
+62s | 35.63 C | -0.02 C/s | WARNING
+63s | 35.63 C | -0.02 C/s | WARNING
+64s | 35.56 C | -0.03 C/s | WARNING
+65s | 35.56 C | -0.02 C/s | WARNING
+66s | 35.56 C | -0.02 C/s | WARNING
+67s | 35.50 C | -0.02 C/s | WARNING
+68s | 35.50 C | -0.02 C/s | WARNING
+69s | 35.50 C | -0.01 C/s | WARNING
+70s | 35.44 C | -0.03 C/s | WARNING
+71s | 35.38 C | -0.03 C/s | WARNING
+72s | 35.38 C | -0.03 C/s | WARNING
+73s | 35.38 C | -0.02 C/s | WARNING
+74s | 35.31 C | -0.03 C/s | WARNING
+75s | 35.31 C | -0.03 C/s | WARNING
+76s | 35.31 C | -0.02 C/s | WARNING
+77s | 35.25 C | -0.03 C/s | WARNING
+78s | 35.25 C | -0.03 C/s | WARNING
+79s | 35.25 C | -0.02 C/s | WARNING
+80s | 35.25 C | -0.01 C/s | WARNING
+81s | 35.19 C | -0.02 C/s | WARNING
+82s | 35.13 C | -0.03 C/s | WARNING
+83s | 35.13 C | -0.02 C/s | WARNING
+84s | 35.13 C | -0.02 C/s | WARNING
+85s | 35.13 C | -0.02 C/s | WARNING
+=================================
+  Thermal Runaway Safety System  
+=================================
+Time(s) | Temp(C) | dT/dt | State
+---------------------------------
+>>> WARNING: Pump ON
+1s | 34.94 C | 0.00 C/s | WARNING
+2s | 35.00 C | 0.00 C/s | WARNING
+3s | 35.00 C | 0.00 C/s | WARNING
+4s | 35.06 C | 0.00 C/s | WARNING
+5s | 35.06 C | 0.00 C/s | WARNING
+6s | 34.94 C | 0.00 C/s | WARNING
+7s | 34.88 C | 0.00 C/s | WARNING
+8s | 34.88 C | 0.00 C/s | WARNING
+9s | 34.88 C | 0.00 C/s | WARNING
+10s | 34.81 C | -0.01 C/s | WARNING
+11s | 34.81 C | -0.02 C/s | WARNING
+12s | 34.81 C | -0.02 C/s | WARNING
+13s | 34.81 C | -0.03 C/s | WARNING
+14s | 34.75 C | -0.03 C/s | WARNING
+15s | 34.75 C | -0.02 C/s | WARNING
+16s | 34.69 C | -0.02 C/s | WARNING
+17s | 34.69 C | -0.02 C/s | WARNING
+18s | 34.69 C | -0.02 C/s | WARNING
+19s | 34.69 C | -0.01 C/s | WARNING
+20s | 34.69 C | -0.01 C/s | WARNING
+21s | 34.63 C | -0.02 C/s | WARNING
+22s | 34.56 C | -0.03 C/s | WARNING
+23s | 34.56 C | -0.02 C/s | WARNING
+24s | 34.56 C | -0.02 C/s | WARNING
+25s | 34.56 C | -0.01 C/s | WARNING
+26s | 34.56 C | -0.01 C/s | WARNING
+27s | 34.50 C | -0.02 C/s | WARNING
+28s | 34.44 C | -0.03 C/s | WARNING
+29s | 34.44 C | -0.03 C/s | WARNING
+30s | 34.44 C | -0.02 C/s | WARNING
+31s | 34.38 C | -0.02 C/s | WARNING
+32s | 34.38 C | -0.02 C/s | WARNING
+33s | 34.38 C | -0.02 C/s | WARNING
+34s | 34.31 C | -0.03 C/s | WARNING
+35s | 34.31 C | -0.03 C/s | WARNING
+36s | 34.25 C | -0.03 C/s | WARNING
+37s | 34.38 C | -0.01 C/s | WARNING
+38s | 34.25 C | -0.02 C/s | WARNING
+39s | 34.25 C | -0.02 C/s | WARNING
+40s | 34.19 C | -0.02 C/s | WARNING
+41s | 34.19 C | -0.02 C/s | WARNING
+42s | 34.19 C | -0.02 C/s | WARNING
+43s | 34.25 C | -0.01 C/s | WARNING
+44s | 34.25 C | -0.01 C/s | WARNING
+45s | 34.13 C | -0.01 C/s | WARNING
+46s | 34.13 C | -0.03 C/s | WARNING
+47s | 34.19 C | -0.01 C/s | WARNING
+48s | 34.06 C | -0.02 C/s | WARNING
+49s | 34.06 C | -0.01 C/s | WARNING
+50s | 34.06 C | -0.01 C/s | WARNING
+51s | 34.00 C | -0.02 C/s | WARNING
+52s | 34.06 C | -0.02 C/s | WARNING
+53s | 34.00 C | -0.03 C/s | WARNING
+54s | 33.94 C | -0.02 C/s | WARNING
+55s | 33.94 C | -0.02 C/s | WARNING
+56s | 33.88 C | -0.03 C/s | WARNING
+57s | 33.88 C | -0.02 C/s | WARNING
+58s | 33.88 C | -0.02 C/s | WARNING
+59s | 33.81 C | -0.03 C/s | WARNING
+60s | 33.81 C | -0.02 C/s | WARNING
+61s | 33.81 C | -0.03 C/s | WARNING
+62s | 33.88 C | -0.01 C/s | WARNING
+63s | 33.75 C | -0.02 C/s | WARNING
+64s | 33.75 C | -0.02 C/s | WARNING
+65s | 33.75 C | -0.01 C/s | WARNING
+66s | 33.69 C | -0.02 C/s | WARNING
+67s | 33.69 C | -0.02 C/s | WARNING
+68s | 33.63 C | -0.02 C/s | WARNING
+69s | 33.63 C | -0.02 C/s | WARNING
+70s | 33.56 C | -0.03 C/s | WARNING
+71s | 33.56 C | -0.03 C/s | WARNING
+72s | 33.56 C | -0.02 C/s | WARNING
+73s | 33.56 C | -0.02 C/s | WARNING
+74s | 33.56 C | -0.02 C/s | WARNING
+75s | 33.56 C | -0.01 C/s | WARNING
+76s | 33.56 C | -0.01 C/s | WARNING
+77s | 33.50 C | -0.01 C/s | WARNING
+78s | 33.44 C | -0.02 C/s | WARNING
+79s | 33.44 C | -0.01 C/s | WARNING
+80s | 33.44 C | -0.01 C/s | WARNING
+81s | 33.44 C | -0.01 C/s | WARNING
+82s | 33.38 C | -0.02 C/s | WARNING
+83s | 33.38 C | -0.02 C/s | WARNING
+84s | 33.38 C | -0.02 C/s | WARNING
+85s | 33.38 C | -0.02 C/s | WARNING
+86s | 33.25 C | -0.03 C/s | WARNING
+87s | 33.25 C | -0.02 C/s | WARNING
+88s | 33.25 C | -0.02 C/s | WARNING
+89s | 33.25 C | -0.02 C/s | WARNING
+90s | 33.19 C | -0.03 C/s | WARNING
+91s | 33.19 C | -0.02 C/s | WARNING
+92s | 33.19 C | -0.02 C/s | WARNING
+93s | 33.13 C | -0.03 C/s | WARNING
+94s | 33.13 C | -0.03 C/s | WARNING
+95s | 33.13 C | -0.01 C/s | WARNING
+96s | 33.06 C | -0.02 C/s | WARNING
+97s | 33.06 C | -0.02 C/s | WARNING
+98s | 33.06 C | -0.02 C/s | WARNING
+99s | 33.00 C | -0.02 C/s | WARNING
+100s | 33.00 C | -0.02 C/s | WARNING
+101s | 33.00 C | -0.02 C/s | WARNING
+102s | 33.00 C | -0.01 C/s | WARNING
+103s | 33.00 C | -0.01 C/s | WARNING
+>>> NORMAL: Pump OFF
+104s | 32.94 C | -0.02 C/s | NORMAL
+105s | 32.81 C | -0.03 C/s | NORMAL
+106s | 32.75 C | -0.03 C/s | NORMAL
+107s | 32.75 C | -0.03 C/s | NORMAL
+108s | 32.75 C | -0.03 C/s | NORMAL
+109s | 32.69 C | -0.03 C/s | NORMAL
+110s | 32.69 C | -0.03 C/s | NORMAL
+111s | 32.69 C | -0.03 C/s | NORMAL
+112s | 32.63 C | -0.04 C/s | NORMAL
+113s | 32.63 C | -0.03 C/s | NORMAL
+114s | 32.56 C | -0.03 C/s | NORMAL
+115s | 32.50 C | -0.03 C/s | NORMAL
+116s | 32.50 C | -0.03 C/s | NORMAL
+117s | 32.50 C | -0.03 C/s | NORMAL
+118s | 32.44 C | -0.03 C/s | NORMAL
+119s | 32.38 C | -0.03 C/s | NORMAL
+120s | 32.44 C | -0.03 C/s | NORMAL
+121s | 32.38 C | -0.03 C/s | NORMAL
+122s | 32.38 C | -0.03 C/s | NORMAL
+123s | 32.31 C | -0.03 C/s | NORMAL
+124s | 32.31 C | -0.02 C/s | NORMAL
+125s | 32.31 C | -0.02 C/s | NORMAL
+126s | 32.25 C | -0.03 C/s | NORMAL
+127s | 32.25 C | -0.02 C/s | NORMAL
+128s | 32.19 C | -0.02 C/s | NORMAL
+129s | 32.19 C | -0.03 C/s | NORMAL
+130s | 32.19 C | -0.02 C/s | NORMAL
+131s | 32.19 C | -0.02 C/s | NORMAL
+132s | 32.13 C | -0.02 C/s | NORMAL
+133s | 32.06 C | -0.03 C/s | NORMAL
+134s | 32.06 C | -0.03 C/s | NORMAL
+135s | 32.06 C | -0.02 C/s | NORMAL
+136s | 32.00 C | -0.03 C/s | NORMAL
+137s | 32.00 C | -0.02 C/s | NORMAL
+138s | 31.94 C | -0.03 C/s | NORMAL
+139s | 31.94 C | -0.03 C/s | NORMAL
+140s | 31.94 C | -0.03 C/s | NORMAL
+141s | 31.87 C | -0.03 C/s | NORMAL
+142s | 31.81 C | -0.03 C/s | NORMAL
+143s | 31.81 C | -0.03 C/s | NORMAL
+144s | 31.81 C | -0.03 C/s | NORMAL
+145s | 31.75 C | -0.03 C/s | NORMAL
+146s | 31.75 C | -0.03 C/s | NORMAL
+147s | 31.75 C | -0.02 C/s | NORMAL
+148s | 31.69 C | -0.03 C/s | NORMAL
+149s | 31.69 C | -0.03 C/s | NORMAL
+150s | 31.62 C | -0.03 C/s | NORMAL
+151s | 31.62 C | -0.02 C/s | NORMAL
+152s | 31.62 C | -0.02 C/s | NORMAL
+153s | 31.56 C | -0.03 C/s | NORMAL
+154s | 31.56 C | -0.02 C/s | NORMAL
+155s | 31.56 C | -0.02 C/s | NORMAL
+156s | 31.50 C | -0.03 C/s | NORMAL
+157s | 31.50 C | -0.02 C/s | NORMAL
+158s | 31.44 C | -0.03 C/s | NORMAL
+159s | 31.44 C | -0.02 C/s | NORMAL
+160s | 31.37 C | -0.03 C/s | NORMAL
+161s | 31.37 C | -0.03 C/s | NORMAL
+162s | 31.37 C | -0.02 C/s | NORMAL
+163s | 31.37 C | -0.02 C/s | NORMAL
+164s | 31.37 C | -0.02 C/s | NORMAL
+165s | 31.31 C | -0.02 C/s | NORMAL
